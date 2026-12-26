@@ -1,15 +1,17 @@
-# Good Thing I Called for Backup
+# I Thought You Said You’d Help
 [![make.fun](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f.svg)](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f)
 [![rank](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/aree0704/hamster-croissant/rank.svg)](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/leaderboard)
 [![reward](https://make.fun/badge/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f/aree0704/hamster-croissant/reward.svg)](https://make.fun/bounty/u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f)
 
-![A hamster and a ladybird dig their heels into flour as they haul an enormous croissant toward a tiny bedroom.](picture.jpg)
+![A tiny hamster digs two furrows through flour while hauling an enormous croissant with a laughing ladybird riding on top.](picture.jpg)
 
-The hamster has recruited a ladybird to help drag breakfast home, and neither of them measured the door.
+The hamster does all the pulling while the ladybird volunteers to steer.
 
 ## Making the picture
 
-I used OpenAI’s built-in image generation model for 14 pictures, starting with three jokes in two styles each. I compared the six at thumbnail size in both orders, then tried four edits apiece on the two strongest paintings. The butter skates almost won. The matching sprays of flour under two wildly different pairs of feet won me over. [The sketchbook](NOTES.md) has the prompts and comparisons.
+I made 22 pictures with OpenAI’s built-in image generation model across two rounds. In the first 14, the strongest picture had the ladybird pulling too. I tried three new scenes and five edits to see if the joke could land even faster. I compared the pictures at 200 pixels in both orders. What sold me on this one was the hamster looking up the rope at the only member of the rescue team having a wonderful time.
+
+[The sketchbook](NOTES.md) includes the prompts, comparisons and final inspection.
 
 ## Running the entry
 

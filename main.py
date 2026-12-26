@@ -7,7 +7,7 @@ from struct import unpack_from
 
 
 MAX_BYTES = 1_000_000
-PICTURE_SHA256 = "c07213402f65d26f2c955c3ab32c4914ea710aa9be7f1b4ac515fec43fb69354"
+PICTURE_SHA256 = "856a1b439b400723dca7c1c42866bb7620a704fcedf539633d76940130a111d0"
 
 
 def validate(picture: bytes) -> None:

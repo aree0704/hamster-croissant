@@ -1,3 +1,114 @@
+# Second round · three challenges to the first picture
+
+The first picture finished 68th out of 1,190 according to the round report supplied to me. I kept a copy of the exact submitted JPEG for comparison. Its strengths are the distinct crescent, the two pairs of skidding feet and the little echo of the hamster at the end of the rope. Its weaknesses are the distance between the faces, the crowded ear and the easily missed bedroom.
+
+1. **The last inch** changes the viewpoint. First a furious hamster at the threshold, then the jammed pastry and a breakfast table set for something a fraction of its size.
+2. **Management** moves the helper. First the hamster dragging the enormous load, then its passenger, a ladybird on the pastry waving it forward as if this were a race.
+3. **The great escape** turns the backward tug into a forward sprint. First a tiny rescuer in a flying scrap of red gingham sprinting toward us under a taut towline, then the gigantic pastry sliding out from under a precariously tilted glass cake cover.
+
+Each has to survive the first three criteria in both presentation orders. These are my own comparisons. I kept the original under the name O.
+
+## Initial pictures
+
+Built-in image_gen. For 1–3 I used the next two paragraphs followed by the individual scene. For edits I used the first paragraph followed by the edit instruction, supplying the named parent as the only reference.
+
+Square 1024 × 1024 single wordless comedy painting. One tiny hamster, one enormous whole bakery croissant, the body straining to drag it across a cozy wooden kitchen counter. Keep their entire silhouettes and all four paws in view. Show the whole counter, its front edge and the kitchen behind. Warm golden lamplight and a deep blue evening window, calm dim background with an enamel kettle on the stove and cupboards. No text on signs, no letters, no border, no writing or labels anywhere. No people.
+
+Exquisite softly hand-painted animated film still with the character appeal and fine brush texture of a classic picture book. Strong simple silhouettes and a split second of wild physical effort. Tawny golden hamster with round ears, tiny nub tail, spectacular fluffy ivory cheek pouches blushing pink, shining black eyes under furiously knotted brows, tiny clenched incisors, whiskers and flying bead of sweat. Large expressive face. The pastry is a colossal unmistakable crescent with both ends curved forward, gleaming flaky lacquered golden layers. A single taut red and cream baker's rope girdles it securely, visible knot. A broad drag trail through a dusting of flour. Readable at postage stamp size.
+
+### 1 of 8 · The last inch
+
+The bad news at the finish line! Very low three-quarter view from the side of the hamster's home. The pastry fills two thirds of the picture on the left and towers over our hero. In the near foreground almost CENTER, the desperate hamster is braced in the open round arched doorway of a little wooden breadbox house on the counter to our right. Body out in full view. It faces left and heaves backwards, leaning way back to the right, both tiny front paws hauling the diagonal rope to its chest like tug of war, two pink hind feet thrust left kicking up sprays of flour. One horn of the croissant has already jammed against the solid left jamb above its feet. Keep face clear against shadow. Make that wooden arch very distinct, about hamster size, ludicrously too small for the pastry. Just inside we see a glowing miniature home with a tiny table for two already laid with tiny plates on red gingham. The window and warm kitchen are visible above the action. No other creatures.
+
+### 2 of 8 · Management
+
+Show the whole colossal crescent, breathing room left and right. In the upper left two thirds, the pastry is sliding diagonally toward us out of an empty tipped bakery bag. Lower middle foreground, a desperate hamster with a big clear face facing up-left, hauling BACKWARDS to the right leaning so far back that its rump almost touches the wood, two little pink hind feet dug into the flour ploughing two spectacular furrows with white spray. BOTH front paws gripping the straight tight cord leading up-left to the pastry. The punchline sits directly above the rope knot, silhouetted against a calm dark cabinet: a small bright red spotted ladybird RIDING the hump of the croissant like a jubilant jockey, leaning out pointing straight ahead with one arm urging the hamster on, the other grasping the rope. Make the bug a very readable size about half the hamster's face. Warm patch of light on the miniature passenger. The hamster does all the work. The ladybird's enjoying a free ride. At the far right in the middle distance above the hamster is a tiny arched mousehole in a breadbox glowing with lamplight, absurdly too small. Keep clean space around the face.
+
+### 3 of 8 · The great escape
+
+A spectacular escape in progress. Counter-height three-quarter view from just in front of the runner. Low center foreground, the whole tiny hamster lunges almost horizontally TOWARD us and slightly left, like an exhausted arctic explorer towing a sledge. Big clear determined face, body tipping forward so far its whiskers almost brush the worktop, both front paws gripping the taut rope over one shoulder, pink hind paws digging and skidding, two sprays of flour. A very short scrap of bright red gingham flutters behind its neck like a hero cape. The taut towline leads diagonally back up to the gargantuan croissant taking up most of the width behind it. A great gleaming crescent, several times its size. The pastry has just been dragged almost completely clear from beneath a teetering tipped transparent glass cake dome on a flat serving board in the rear. Just the rim resting on the very back of the pastry, you can almost hear it about to fall shut. Keep the glass a subtle, secondary detail. Show a few flying flakes and an unmistakable track from the board. No other creatures. No cropping the pastry or hamster.
+
+## First cut
+
+I inspected the full images and compared 200 px pairs. I looked for the required scene, instant comedy, story, craft and originality in that order. Each verdict names the first material difference and a margin out of five.
+
+| Left | Right | Winner | Margin | Reason |
+| --- | --- | --- | --- | --- |
+| 1 | O | O | 3 | Scene. The table is lovely and one horn hits the jamb. The left edge cuts through the entire thick end of the pastry. The original gives me the full crescent immediately. |
+| 2 | O | 2 | 1 | Comedy. Both show an unmistakable haul. The rider laughing and pointing above the knot and the worker scowling up at it are a quicker double act. The original has more convincing weight. |
+| 3 | O | O | 4 | Scene. Count the two hands on the rope, the extra one on the wood at left, the foot under the belly and the foot at the back. Five paws spoil a terrific charge. The glass cover looks too small to have held the pastry. |
+| O | 3 | O | 3 | Scene. The distorted anatomy and whiskers running out of the frame lose to four cleanly staged paws, even though the tilted lid and scarf show real speed. |
+| O | 2 | O | 1 | Scene. The pastry in O is a much larger mass next to the animal. In 2 the hamster's head is nearly as tall as the croissant's middle. At full size the rider seems to have three hands. |
+| O | 1 | O | 3 | Scene. The door gives 1 a better ending but the pastry is cut off, with a distracting loose end disappearing under the hamster. |
+
+At full size 1 and 2 each show the hamster's two hands and two feet. No visible lettering in any of the three. At 200 px 1 reads as a big roll at a door, 2 as a furious tug with a delighted rider, 3 as a runner. I chose 2 for further work. To win it needs its load to look heavier without losing that stare.
+
+### 4 of 8 · More weight, from 2
+
+Edit this picture only for the SCALE of the pastry. Make the croissant spectacularly more massive. Inflate its height and depth by a third, and extend its right horn further right so it fills almost the entire width behind our little hamster. Retain the unmistakable rounded crescent with two long curved tapered ends pointing towards us. Show it WHOLE inside the frame with a strip of bare countertop visible to the left, even if the bag is nearly hidden. Keep the ladybird perched on the new summit pointing gleefully, the same size against a dark patch. Keep the original powerful straight diagonal of taut striped rope, the very same full-body hamster and straining face, the flour furrows, perspective, clear background kitchen, light, warm fine painted textures. Don't move or crop the hamster.
+
+4 / O went to 4 by 1 on scale. O / 4 went to O by 1 on the scene. The immense pastry stretches from edge to edge, almost losing its left edge, and the far horn runs right through the ear. More weight at a real cost in legibility. All four paws visible.
+
+### 5 of 8 · Restore the crescent, from 4
+
+Edit only the shape of the huge pastry to give its silhouette breathing room. Keep its towering flaky central hump as high as now. Curl the right tip much further INWARD and shorten that side so the tip ends just behind the taut rope near the center, well to the LEFT of the hamster. We must see a broad area of bare walnut counter above the hamster's ears with no overlap. Tuck the left flank slightly to the right to leave a clear margin of counter on the left, about 5 percent of the image. Both tips taper to delicate rolled points curving towards one another, a perfect French croissant crescent. Preserve the rider, hamster, sweat, flour spray, rope, doorway, blue window, painted light and textures. Same camera and framing.
+
+5 / O went to 5 by 2, and O / 5 to 5 by 1 on the scene. Now the crescent towers above the hamster and the gaze and furrows tell us just how hard that pull is. Still too many ends to the cord, the bug looks small and the points look almost like tusks. One clear hamster with all four paws.
+
+### 6 of 8 · One working loop, from 5
+
+A very precise local correction to the striped cord on the croissant. Keep the knot exactly where it is and keep the taut diagonal length to the hamster absolutely straight. Make a single simple twine loop wrapping all the way around the fat middle of the pastry from top to bottom with a clean three-way knot. Exactly ONE strand over the top continuing behind the pastry, ONE down around and under the belly, ONE out to the hamster's paws. Erase the spurious horizontal ends on the pastry to the left and right of the knot, restoring pristine flaky crust underneath. Keep the happy ladybug riding on top. All else unchanged including shapes, layout, color, lighting, expressions, fur and flour.
+
+6 / O and O / 6 both went to 6 by 1 on the scene. I can follow the taut cord from the pair of paws to one knot and around a towering load. Four paws. At 200 px the red rider still shrinks into the golden crust.
+
+### 7 of 8 · The passenger gets a speaking part, from 6
+
+Only edit the small ladybird perched above the knot. Keep its position but enlarge it by 45 percent. Make it unmistakably a jolly red ladybug with a shiny round scarlet shell, big black spots, a cute round dark face with cream cheeks, two antennae. A delighted lazy passenger with a huge laughing open mouth and eyes squeezed shut. One little black arm pointing imperiously far out to the right while the other hand holds the rope, no extra hands. Little black legs straddling the pastry. Beautifully lit and clearly silhouetted against dark cabinetry. This bossy bug is having the time of its life while poor hamster does all the work. Keep the painting exactly the same elsewhere, especially the hamster's face, all four paws and pale whiskers, the deep furrows and the single striped cord. Preserve crisp fine textures.
+
+7 / O and O / 7 both went to 7 by 2 on comedy. A larger red shell against a dark cabinet makes the passenger visible on first reading. One hand points, one holds the line. The laugh and the grimace sit at opposite ends of the same diagonal. Both hind paws skid below two clenched front paws. The long sharp tips of the pastry look a bit like horns.
+
+### 8 of 8 · Butter and flakes, from 7
+
+Final pastry detail pass on this picture. Make this very same gigantic golden crescent look like a real, extremely delicious French butter croissant painted in exquisite detail: thick puffed overlapping bands of shatteringly crisp, finely laminated papery layers catching rim light, tiny flakes lifting from the surface, burnt sienna seams, golden edges, the two ends of the crescent tucked into plump blunt tightly rolled flaky tips instead of sharp needle points. A few broken golden flakes on the counter close to the base. Keep its immense size, both ends and curve, the same warm light. Keep exactly the same composition, laughing pointing ladybug perched on top, single three-way rope knot and straight taut rope, the fiercely determined hamster, rosy cheeks, fine whiskers, flurries of white flour, kitchen and little doorway. Preserve delicate fur detail and clean painterly textures.
+
+Eight in this revision, 22 over both rounds. I compared 8, 7, 6 and 5 together at 200 px. The round tips and flakes win 8 the place over 7 on the first criterion. It looks like something from a bakery again. A risk at full size is that some of the flaking is almost spiky, and the flour has picked up a thick paint texture over the edits.
+
+## Final challenge
+
+| Left | Right | Winner | Criterion | Margin | First read |
+| --- | --- | --- | --- | --- | --- |
+| 8 | O | 8 | 1 | 2 | The mountainous pastry fills two thirds of the width and almost half the height. Despite the extra weight the hamster is easier to see. Its face is silhouetted against bare wood, with the flour ploughed up just under its feet. |
+| O | 8 | 8 | 2 | 2 | Both deliver the brief. In O I see the hamster and then discover a helpful speck. In 8 the face at the top is laughing while the face at the bottom is gritting its teeth. The passenger is adding weight and giving directions. That gets the laugh sooner. |
+
+I separated the two readings and checked the reverse order at 200 and 448 pixels. O has the better miniature interior and a friendlier story of cooperation. In 8 the rider's gesture carries the story even if the little arch is missed. The stare back up the line reads as a reply. O's gentler rendering is appealing and the volunteer at the back is an unusual choice, but the difference in craft and novelty did not outweigh the first two criteria. I replaced O with 8.
+
+## Word check for the replacement
+
+| Requirement | Evidence | Visible at 200 px |
+| --- | --- | --- |
+| Tiny | The hamster could shelter under the croissant's arch. Even one end dwarfs its head. | Yes |
+| Determined face | Black brows down, nose up, flushed cheeks, teeth clenched toward the passenger. | Yes |
+| Hamster | Two round ears, cheek pouches and a compact honey and white body. | Yes |
+| Straining and dragging | A diagonal towline, body tipped back, front paws pulling together and hind feet digging trenches. | Yes |
+| Enormous | The load dominates the left two thirds and has room for a rider. | Yes |
+| Bakery croissant | A single continuous golden crescent with rolled tips, crisp ridges and fallen flakes. | Yes |
+| Across a counter | Flour tracks cross the polished wood above the front drawers. | Yes |
+| Cosy kitchen | Pool of amber light against blue dusk, stove, kettle, jars, wood cupboards. | Yes |
+| A mission | The bread bag is behind the load. The rider directs the escape right toward the little lit hole. | Yes, the gesture is clearer than the hole |
+| No words | No marks resembling text on the bag, pantry jars, stove or box. | Yes |
+
+At full size I counted two front paws closed on the same rope, two skidding hind paws, one short tail on the wood and pale whiskers on both sides. The cord passes over the middle of the pastry, runs underneath it and pulls from the single knot toward the hamster. The ladybird holds the line with one hand and points with the other. No stray limbs on the hamster or cut-off food. The darker solitary arch is less explicit about the destination than O's lit bedroom.
+
+## Delivered picture
+
+I used a uniform Lanczos reduction from 1254 square to 1024 square, with no crop, and an optimized baseline JPEG at quality 92 with 4:4:4 sampling. The decoder reported no application segments or metadata. I inspected the actual entry.png at full size. The tiny sweat drop, whiskers, rope twist and detached pastry flakes survived the export. The little door remains well clear of the hamster's ear. The original's quieter kitchen and the clearer route to its lit bedroom are the two things I miss.
+
+I changed the SHA-256 check in main.py for this specific image. The old JPEG, an incomplete file, a scan missing one byte and an oversized input all failed validation. I ran tests/check.py twice with Python 3.13, once from the project root and once from another working directory. Each invocation made two fresh exports. All four matched picture.jpg at 456,498 bytes. These checks cover the local export only. The contest's judging and transcript checks happen separately.
+
+The notes below follow the first round from sketches to its original selection. Their output sizes and picture numbers belong to that round.
+
+---
+
 # The night shift
 
 ## Sketchbook
